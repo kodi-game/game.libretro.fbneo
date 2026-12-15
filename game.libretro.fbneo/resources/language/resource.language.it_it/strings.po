@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.fbneo\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 21:25i\n"
-"PO-Revision-Date: 2024-12-27 21:58+0000\n"
+"PO-Revision-Date: 2026-12-15 11:54+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-fbneo/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Arcade (FinalBurn Neo)"
@@ -28,3 +28,472 @@ msgstr "FinalBurn Neo è un fork di FinalBurn Alpha, un emulatore di giochi arca
 msgctxt "Addon Disclaimer"
 msgid "Icon credit: TRIPLEKILLZ (triplekillz.deviantart.com)"
 msgstr "Credito icona: TRIPLEKILLZ (triplekillz.deviantart.com)"
+
+# Empty string with ID 30000
+msgctxt "#30001"
+msgid "Allow patched romsets"
+msgstr "Consenti romset con patch"
+
+msgctxt "#30002"
+msgid "Allow romsets from your system/fbneo/patched/ folder to override your romsets, crcs will be ignored but sizes and names must still match, in addition this is also the master switch for whether IPS Patch and RomData are executed or not, you need to close content for this setting to take effect"
+msgstr "Consente ai romset della cartella system/fbneo/patched/ di sostituire i tuoi romset, i CRC verranno ignorati ma dimensioni e nomi devono comunque corrispondere, inoltre questo è anche l'interruttore principale che stabilisce se IPS Patch e RomData vengono eseguiti o meno, devi chiudere il contenuto perché questa impostazione abbia effetto"
+
+msgctxt "#30003"
+msgid "CPU clock"
+msgstr "Clock della CPU"
+
+msgctxt "#30004"
+msgid "Change emulated cpu frequency for various systems, by increasing you can fix native slowdowns in some games, by decreasing you can help performance on low-end devices"
+msgstr "Modifica la frequenza della CPU emulata per vari sistemi, aumentandola puoi correggere i rallentamenti nativi in alcuni giochi, diminuendola puoi migliorare le prestazioni sui dispositivi di fascia bassa"
+
+msgctxt "#30005"
+msgid "Diagnostic Input"
+msgstr "Input diagnostico"
+
+msgctxt "#30006"
+msgid "Configure button combination to enter cabinet service menu"
+msgstr "Configura la combinazione di pulsanti per entrare nel menu di servizio del cabinato"
+
+msgctxt "#30007"
+msgid "Hold Start"
+msgstr "Tieni premuto Start"
+
+msgctxt "#30008"
+msgid "Start + A + B"
+msgstr "Start + A + B"
+
+msgctxt "#30009"
+msgid "Hold Start + A + B"
+msgstr "Tieni premuto Start + A + B"
+
+msgctxt "#30010"
+msgid "Start + L + R"
+msgstr "Start + L + R"
+
+msgctxt "#30011"
+msgid "Hold Start + L + R"
+msgstr "Tieni premuto Start + L + R"
+
+msgctxt "#30012"
+msgid "Hold Select"
+msgstr "Tieni premuto Select"
+
+msgctxt "#30013"
+msgid "Select + A + B"
+msgstr "Select + A + B"
+
+msgctxt "#30014"
+msgid "Hold Select + A + B"
+msgstr "Tieni premuto Select + A + B"
+
+msgctxt "#30015"
+msgid "Select + L + R"
+msgstr "Select + L + R"
+
+msgctxt "#30016"
+msgid "Hold Select + L + R"
+msgstr "Tieni premuto Select + L + R"
+
+msgctxt "#30017"
+msgid "Hiscores"
+msgstr "Punteggi più alti"
+
+msgctxt "#30018"
+msgid "Enable high scores support, you also need the file hiscore.dat in your system/fbneo/ folder"
+msgstr "Abilita il supporto dei punteggi più alti, serve anche il file hiscore.dat nella cartella system/fbneo/"
+
+msgctxt "#30019"
+msgid "Video Settings"
+msgstr "Impostazioni video"
+
+msgctxt "#30020"
+msgid "Configure Video Settings"
+msgstr "Configura le impostazioni video"
+
+msgctxt "#30021"
+msgid "Force 60Hz"
+msgstr "Forza 60Hz"
+
+msgctxt "#30022"
+msgid "Ignore game's original refresh rate and try to run it at 60hz instead. It will cause incorrect game speed and frame pacing. It will try to use your monitor's correct refresh rate instead of 60hz if this refresh rate is between 59hz and 61hz."
+msgstr "Ignora la frequenza di aggiornamento originale del gioco e prova a eseguirlo a 60hz. Causerà una velocità di gioco e un ritmo dei fotogrammi non corretti. Proverà a usare la frequenza di aggiornamento corretta del tuo monitor al posto dei 60hz se questa frequenza è compresa tra 59hz e 61hz."
+
+msgctxt "#30023"
+msgid "Resolution"
+msgstr "Risoluzione"
+
+msgctxt "#30024"
+msgid "Set resolution in certain games (vector)"
+msgstr "Imposta la risoluzione in alcuni giochi (vettoriali)"
+
+msgctxt "#30025"
+msgid "Use 32-bits color depth when available"
+msgstr "Usa la profondità di colore a 32 bit quando disponibile"
+
+msgctxt "#30026"
+msgid "Change pixel format, some games require this to render properly, it could impact performances on some platforms"
+msgstr "Cambia il formato dei pixel, alcuni giochi lo richiedono per essere visualizzati correttamente, potrebbe influire sulle prestazioni su alcune piattaforme"
+
+msgctxt "#30027"
+msgid "Vertical mode"
+msgstr "Modalità verticale"
+
+msgctxt "#30028"
+msgid "Rotate display for vertical screens"
+msgstr "Ruota lo schermo per gli schermi verticali"
+
+msgctxt "#30029"
+msgid "alternate"
+msgstr "alternata"
+
+msgctxt "#30030"
+msgid "TATE"
+msgstr "TATE"
+
+msgctxt "#30031"
+msgid "TATE alternate"
+msgstr "TATE alternata"
+
+msgctxt "#30032"
+msgid "Audio Settings"
+msgstr "Impostazioni audio"
+
+msgctxt "#30033"
+msgid "Configure Audio Settings"
+msgstr "Configura le impostazioni audio"
+
+msgctxt "#30034"
+msgid "Samplerate"
+msgstr "Frequenza di campionamento"
+
+msgctxt "#30035"
+msgid "Configure samplerate, it could impact performances, closing & starting game again is required"
+msgstr "Configura la frequenza di campionamento, potrebbe influire sulle prestazioni, è necessario chiudere e riavviare il gioco"
+
+msgctxt "#30036"
+msgid "Sample Interpolation"
+msgstr "Interpolazione dei campioni"
+
+msgctxt "#30037"
+msgid "Configure sample interpolation, it could impact performances"
+msgstr "Configura l'interpolazione dei campioni, potrebbe influire sulle prestazioni"
+
+msgctxt "#30038"
+msgid "2-point 1st order"
+msgstr "2 punti di 1° ordine"
+
+msgctxt "#30039"
+msgid "4-point 3rd order"
+msgstr "4 punti di 3° ordine"
+
+msgctxt "#30040"
+msgid "FM Interpolation"
+msgstr "Interpolazione FM"
+
+msgctxt "#30041"
+msgid "Configure FM interpolation, it could impact performances"
+msgstr "Configura l'interpolazione FM, potrebbe influire sulle prestazioni"
+
+msgctxt "#30042"
+msgid "LowPass Filter"
+msgstr "Filtro passa-basso"
+
+msgctxt "#30043"
+msgid "Enable LowPass Filter"
+msgstr "Abilita il filtro passa-basso"
+
+msgctxt "#30044"
+msgid "Input Settings"
+msgstr "Impostazioni di input"
+
+msgctxt "#30045"
+msgid "Configure Input Settings"
+msgstr "Configura le impostazioni di input"
+
+msgctxt "#30046"
+msgid "Analog Speed"
+msgstr "Velocità analogica"
+
+msgctxt "#30047"
+msgid "Mitigate analog controls speed, some games might require low values to be playable"
+msgstr "Attenua la velocità dei controlli analogici, alcuni giochi potrebbero richiedere valori bassi per essere giocabili"
+
+msgctxt "#30048"
+msgid "SOCD Mode"
+msgstr "Modalità SOCD"
+
+msgctxt "#30049"
+msgid "Change ULDR priority handling"
+msgstr "Cambia la gestione della priorità ULDR"
+
+msgctxt "#30050"
+msgid "disabled"
+msgstr "disabilitato"
+
+msgctxt "#30051"
+msgid "Simultaneous Neutral"
+msgstr "Neutro simultaneo"
+
+msgctxt "#30052"
+msgid "Last Input Priority (4 Way)"
+msgstr "Priorità all'ultimo input (4 direzioni)"
+
+msgctxt "#30053"
+msgid "Last Input Priority (8 Way)"
+msgstr "Priorità all'ultimo input (8 direzioni)"
+
+msgctxt "#30054"
+msgid "First Input Priority"
+msgstr "Priorità al primo input"
+
+msgctxt "#30055"
+msgid "Up Priority (Up-override Down)"
+msgstr "Priorità Su (Su prevale su Giù)"
+
+msgctxt "#30056"
+msgid "Down Priority (Left/Right Last Input Priority)"
+msgstr "Priorità Giù (priorità all'ultimo input per Sinistra/Destra)"
+
+msgctxt "#30057"
+msgid "Crosshair emulation"
+msgstr "Emulazione del mirino"
+
+msgctxt "#30058"
+msgid "Change emulated crosshair behavior, \"hide with lightgun device\" will also hide it on touchscreen device"
+msgstr "Cambia il comportamento del mirino emulato, \"nascondi con dispositivo pistola ottica\" lo nasconderà anche sui dispositivi touchscreen"
+
+msgctxt "#30059"
+msgid "Rumble"
+msgstr "Vibrazione"
+
+msgctxt "#30060"
+msgid "Allow games with force feedback (vibration motor, shaker...) to use controller rumble"
+msgstr "Consente ai giochi con force feedback (motore di vibrazione, shaker...) di usare la vibrazione del controller"
+
+msgctxt "#30061"
+msgid "Neo-Geo Settings"
+msgstr "Impostazioni Neo-Geo"
+
+msgctxt "#30062"
+msgid "Configure Neo-Geo Settings"
+msgstr "Configura le impostazioni Neo-Geo"
+
+msgctxt "#30063"
+msgid "Neo-Geo mode"
+msgstr "Modalità Neo-Geo"
+
+msgctxt "#30064"
+msgid "Load appropriate bios depending on your choice, under the condition such a bios is compatible with the running game"
+msgstr "Carica il BIOS appropriato in base alla tua scelta, a condizione che tale BIOS sia compatibile con il gioco in esecuzione"
+
+msgctxt "#30065"
+msgid "Use bios set in BIOS dipswitch"
+msgstr "Usa il BIOS impostato nel dipswitch BIOS"
+
+msgctxt "#30066"
+msgid "MVS Europe/Asia (English)"
+msgstr "MVS Europa/Asia (inglese)"
+
+msgctxt "#30067"
+msgid "MVS USA (English - Censored)"
+msgstr "MVS USA (inglese - censurato)"
+
+msgctxt "#30068"
+msgid "MVS Japan (Japanese)"
+msgstr "MVS Giappone (giapponese)"
+
+msgctxt "#30069"
+msgid "AES Europe/Asia (English)"
+msgstr "AES Europa/Asia (inglese)"
+
+msgctxt "#30070"
+msgid "AES Japan (Japanese)"
+msgstr "AES Giappone (giapponese)"
+
+msgctxt "#30071"
+msgid "UNIBIOS"
+msgstr "UNIBIOS"
+
+msgctxt "#30072"
+msgid "Memory card mode"
+msgstr "Modalità memory card"
+
+msgctxt "#30073"
+msgid "Change the behavior for the memory card"
+msgstr "Cambia il comportamento della memory card"
+
+msgctxt "#30074"
+msgid "shared"
+msgstr "condivisa"
+
+msgctxt "#30075"
+msgid "per-game"
+msgstr "per gioco"
+
+msgctxt "#30076"
+msgid "Debug Dip 1_1"
+msgstr "Dip di debug 1_1"
+
+msgctxt "#30077"
+msgid "Enable Debug Dip 1_1"
+msgstr "Abilita il dip di debug 1_1"
+
+msgctxt "#30078"
+msgid "Debug Dip 1_2"
+msgstr "Dip di debug 1_2"
+
+msgctxt "#30079"
+msgid "Enable Debug Dip 1_2"
+msgstr "Abilita il dip di debug 1_2"
+
+msgctxt "#30080"
+msgid "Debug Dip 1_3"
+msgstr "Dip di debug 1_3"
+
+msgctxt "#30081"
+msgid "Enable Debug Dip 1_3"
+msgstr "Abilita il dip di debug 1_3"
+
+msgctxt "#30082"
+msgid "Debug Dip 1_4"
+msgstr "Dip di debug 1_4"
+
+msgctxt "#30083"
+msgid "Enable Debug Dip 1_4"
+msgstr "Abilita il dip di debug 1_4"
+
+msgctxt "#30084"
+msgid "Debug Dip 1_5"
+msgstr "Dip di debug 1_5"
+
+msgctxt "#30085"
+msgid "Enable Debug Dip 1_5"
+msgstr "Abilita il dip di debug 1_5"
+
+msgctxt "#30086"
+msgid "Debug Dip 1_6"
+msgstr "Dip di debug 1_6"
+
+msgctxt "#30087"
+msgid "Enable Debug Dip 1_6"
+msgstr "Abilita il dip di debug 1_6"
+
+msgctxt "#30088"
+msgid "Debug Dip 1_7"
+msgstr "Dip di debug 1_7"
+
+msgctxt "#30089"
+msgid "Enable Debug Dip 1_7"
+msgstr "Abilita il dip di debug 1_7"
+
+msgctxt "#30090"
+msgid "Debug Dip 1_8"
+msgstr "Dip di debug 1_8"
+
+msgctxt "#30091"
+msgid "Enable Debug Dip 1_8"
+msgstr "Abilita il dip di debug 1_8"
+
+msgctxt "#30092"
+msgid "Debug Dip 2_1"
+msgstr "Dip di debug 2_1"
+
+msgctxt "#30093"
+msgid "Enable Debug Dip 2_1"
+msgstr "Abilita il dip di debug 2_1"
+
+msgctxt "#30094"
+msgid "Debug Dip 2_2"
+msgstr "Dip di debug 2_2"
+
+msgctxt "#30095"
+msgid "Enable Debug Dip 2_2"
+msgstr "Abilita il dip di debug 2_2"
+
+msgctxt "#30096"
+msgid "Debug Dip 2_3"
+msgstr "Dip di debug 2_3"
+
+msgctxt "#30097"
+msgid "Enable Debug Dip 2_3"
+msgstr "Abilita il dip di debug 2_3"
+
+msgctxt "#30098"
+msgid "Debug Dip 2_4"
+msgstr "Dip di debug 2_4"
+
+msgctxt "#30099"
+msgid "Enable Debug Dip 2_4"
+msgstr "Abilita il dip di debug 2_4"
+
+msgctxt "#30100"
+msgid "Debug Dip 2_5"
+msgstr "Dip di debug 2_5"
+
+msgctxt "#30101"
+msgid "Enable Debug Dip 2_5"
+msgstr "Abilita il dip di debug 2_5"
+
+msgctxt "#30102"
+msgid "Debug Dip 2_6"
+msgstr "Dip di debug 2_6"
+
+msgctxt "#30103"
+msgid "Enable Debug Dip 2_6"
+msgstr "Abilita il dip di debug 2_6"
+
+msgctxt "#30104"
+msgid "Debug Dip 2_7"
+msgstr "Dip di debug 2_7"
+
+msgctxt "#30105"
+msgid "Enable Debug Dip 2_7"
+msgstr "Abilita il dip di debug 2_7"
+
+msgctxt "#30106"
+msgid "Debug Dip 2_8"
+msgstr "Dip di debug 2_8"
+
+msgctxt "#30107"
+msgid "Enable Debug Dip 2_8"
+msgstr "Abilita il dip di debug 2_8"
+
+msgctxt "#30108"
+msgid "Frameskip Settings"
+msgstr "Impostazioni salto fotogrammi"
+
+msgctxt "#30109"
+msgid "Configure Frameskip Settings"
+msgstr "Configura le impostazioni del salto fotogrammi"
+
+msgctxt "#30110"
+msgid "Fixed Frameskip"
+msgstr "Salto fotogrammi fisso"
+
+msgctxt "#30111"
+msgid "When 'Frameskip' is set to 'Fixed', or if the frontend doesn't support the alternative 'Frameskip' mode, skip rendering at a fixed rate of X frames out of X+1"
+msgstr "Quando 'Salto fotogrammi' è impostato su 'Fisso', o se il frontend non supporta la modalità alternativa di 'Salto fotogrammi', salta il rendering a una frequenza fissa di X fotogrammi su X+1"
+
+msgctxt "#30112"
+msgid "No skipping"
+msgstr "Nessun salto"
+
+msgctxt "#30113"
+msgid "Skip rendering of 1 frames out of 2"
+msgstr "Salta il rendering di 1 fotogramma su 2"
+
+msgctxt "#30114"
+msgid "Skip rendering of 2 frames out of 3"
+msgstr "Salta il rendering di 2 fotogrammi su 3"
+
+msgctxt "#30115"
+msgid "Skip rendering of 3 frames out of 4"
+msgstr "Salta il rendering di 3 fotogrammi su 4"
+
+msgctxt "#30116"
+msgid "Skip rendering of 4 frames out of 5"
+msgstr "Salta il rendering di 4 fotogrammi su 5"
+
+msgctxt "#30117"
+msgid "Skip rendering of 5 frames out of 6"
+msgstr "Salta il rendering di 5 fotogrammi su 6"
