@@ -23,6 +23,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Arcade (FinalBurn Neo)</summary>
 		<summary lang="cs_CZ">Arkáda (FinalBurn Neo)</summary>
 		<summary lang="da_DK">Arcade (FinalBurn Neo)</summary>
 		<summary lang="en_GB">Arcade (FinalBurn Neo)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">Arcade (FinalBurn Neo)</summary>
 		<summary lang="sv_SE">Arcade (FinalBurn Neo)</summary>
 		<summary lang="zh_CN">街机（FinalBurn Neo）</summary>
+		<description lang="ca_ES">FinalBurn Neo és una bifurcació de FinalBurn Alpha, un emulador de jocs arcade.[CR][CR]L&apos;emulació de FB Neo inclou Capcom CPS-1 i CPS-2, SNK Neo-Geo, Toaplan, Cave i Sega System 16.</description>
 		<description lang="cs_CZ">FinalBurn Neo je odvozená verze FinalBurn Alpha, emulátoru arkádových her.[CR][CR]Emulace ve FB Neo zahrnuje Capcom CPS-1 a CPS-2, SNK Neo-Geo, Toaplan, Cave a Sega System 16.</description>
 		<description lang="da_DK">FinalBurn Neo er en fork af FinalBurn Alpha, en emulator af arkadespil.[CR][CR]FB Neo-emulering inkluderer Capcom CPS-1 og CPS-2, SNK Neo-Geo, Toaplan, Cave og Sega System 16.</description>
 		<description lang="de_DE">FinalBurn Neo ist ein Fork von FinalBurn Alpha, einem Emulator für Arcade-Spiele.[CR][CR]Die Emulation von FB Neo umfasst Capcom CPS-1 und CPS-2, SNK Neo-Geo, Toaplan, Cave und Sega System 16.</description>
@@ -44,6 +46,7 @@
 		<description lang="ru_RU">FinalBurn Neo — это форк FinalBurn Alpha, эмулятора аркадных игр.[CR][CR]Эмуляция FB Neo включает в себя Capcom CPS-1 и CPS-2, SNK Neo-Geo, Toaplan, Cave и Sega System 16.</description>
 		<description lang="sv_SE">FinalBurn Neo är en förgrening av FinalBurn Alpha, en emulator för arkadspel.[CR][CR]FB Neo emulerar bland annat Capcom CPS-1 och CPS-2, SNK Neo-Geo, Toaplan, Cave och Sega System 16.</description>
 		<description lang="zh_CN">FinalBurn Neo 是 FinalBurn Alpha 的一个分支，它是街机游戏的模拟器。[CR][CR]FB Neo 仿真包括 Capcom CPS-1 和 CPS-2、SNK Neo Geo、Toaplan、Cave 和 Sega System 16。</description>
+		<disclaimer lang="ca_ES">Crèdit de la icona: TRIPLEKILLZ (triplekillz.deviantart.com)</disclaimer>
 		<disclaimer lang="cs_CZ">Autor ikony: TRIPLEKILLZ (triplekillz.deviantart.com)</disclaimer>
 		<disclaimer lang="da_DK">Billedekredit: TRIPLEKILLZ (triplekillz.deviantart.com)</disclaimer>
 		<disclaimer lang="de_DE">Symbolverweis: TRIPLEKILLZ (triplekillz.deviantart.com)</disclaimer>
